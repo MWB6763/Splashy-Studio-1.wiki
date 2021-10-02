@@ -1,1 +1,0 @@
-Welcome to the Splashy Studio 1.0 Wiki!
